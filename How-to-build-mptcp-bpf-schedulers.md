@@ -15,7 +15,7 @@ clang -O2 -target -bpf -I ../../../../tools/lib/ -I .  -g -c progs/mptcp_bpf_rr.
 
 ## 依存系
 ```
-sudo apt-get install gcc-multilib
+sudo apt-get install gcc-multilib libcap-dev
 ```
 
 ## loadする
