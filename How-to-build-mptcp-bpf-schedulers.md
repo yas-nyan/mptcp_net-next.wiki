@@ -1,11 +1,13 @@
 # how to use
 
 ## コンパイルする
+これを発見するのは大変
 ```
 ./scripts/bpf_doc.py --header --filename ./tools/include/uapi/linux/bpf.h > tools/lib/bpf/bpf_helper_defs.h
 
 cd tools/testing/selftests/bpf/
-clang -O2 -target -bpf -I ../../../../tools/lib/  -g -c progs/mptcp_bpf_rr.c -o mptcp_bpf_rr.o
+clang -O2 -target -bpf -I ../../../../tools/lib/ -I .  -g -c progs/mptcp_bpf_rr.c -o mptcp_bpf_rr.o
+
 ```
 ## bpftoolをコンパイルする
 - Kernel リポジトリでbpftoolをmake, make install
